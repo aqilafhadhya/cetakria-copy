@@ -15,7 +15,7 @@ CetakRia Centre adalah website manajemen percetakan yang menyediakan layanan, se
 7. Lihat riwayat pesanan
 8. Ubah profil dan ganti password
 
-# Operator
+## Operator
 1. Dashboard (ringkasan operasional)
 2. Antrean pesanan dan detail pesanan (buka/unduh file pelanggan)
 3. Verifikasi pembayaran (terima atau tolak bukti bayar)
