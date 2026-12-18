@@ -1,2 +1,2 @@
 # cetakria-copy
-CetakRia Centre merupakan aplikasi web manajemen percetakan yang membantu proses pemesanan layanan cetak dan penjilidan secara digital. Sistem ini menyediakan fitur pengelolaan pesanan, pembayaran, antrean, layanan dan harga, arsip dokumen, serta laporan transaksi dengan hak akses Operator dan Pelanggan.
+CetakRia Centre adalah website manajemen percetakan yang menyediakan layanan, seperti cetak dokumen hitam putih, cetak dokumen berwarna, dan penjilidan. Website ini dilengkapi fitur pemesanan online, pengunggahan dokumen, pembayaran, pemantauan status pesanan, pengelolaan antrean, verifikasi pembayaran, serta laporan transaksi untuk memudahkan proses pelayanan dan operasional percetakan.
